@@ -1,0 +1,73 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.aboutMe {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    width: 1000px;
+    height: 600px;
+    border: 2px solid black;
+    border-radius: 25px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+.name, .occupation, .contacts {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contacts {
+    display: flex;
+    gap: 20px; 
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-photo {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.name h1{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+}
+
+.occupation {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+}
+.contacts{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+}
+.phone{
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 10px 30px;
+}
+.email{
+    border: 2px solid black;
+    border-radius: 25px;
+    padding: 10px 30px;
+}
